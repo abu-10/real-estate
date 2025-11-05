@@ -1,0 +1,280 @@
+@import "../../responsive.scss";
+
+.singlepage{
+    display:flex;
+    height: 100%;
+    font-family: sans-serif;
+
+    @include sm{
+        display: flex;
+        flex-direction: column;
+        gap:40px;
+    }
+
+    .details{
+        flex: 3;
+
+        @include sm{
+            flex: none;
+        }
+
+
+        .wrapper{
+            padding-right: 50px;
+
+            @include sm{
+                padding-right: 0px;
+            }
+
+            .info{
+                display: flex;
+                flex-direction: column;
+                gap: 30px;
+                width: 100%;
+
+                .top{
+                    display: flex;
+                    justify-content: space-between;
+                    height: 120px;
+                    width: 100%;
+
+                    @include sm{
+                        height: 150px;
+                    }
+                    
+                    .roomInfo{
+                        display: flex;
+                        flex-direction: column;
+                        justify-content: space-between;
+
+                        .title{
+                            h1{
+                                font-size: 20px;
+                            }
+                        }
+
+                        .address{
+                            display: flex;
+                            align-items: center;
+                            gap: 10px;
+                            color: grey;
+                        }
+                        .price{
+                            display: inline-flex;
+                            width: max-content;
+                            background-color: #E9D484;
+                            padding: 5px;
+                            border-radius: 5px;
+                        }
+                    }
+                    .userInfo{
+                        display: flex;
+                        flex-direction: column;
+                        background-color: #E9D484;
+                        border-radius: 10px;
+                        justify-content: center;
+                        align-items: center;
+                        padding: 0px 30px;
+
+                        .image{
+                            img{
+                                height: 50px;
+                                width: 50px;
+                                border-radius: 50px;
+                            }
+                        }
+                    }
+                }
+                .bottom {
+                    text-align: justify;       
+                    text-justify: inter-word;  // adjusts spacing between words
+                    line-height: 1.6;          // adds readability
+                    letter-spacing: 0.3px;     // subtle space between letters
+                    word-spacing: 2px;         // adds a little breathing room between words
+                    padding: 10px 0;
+                    color: #333;
+                    font-size: 1rem;
+                    font-family: "Poppins", sans-serif;
+
+
+                    p {
+                        margin-bottom: 10px;
+                    }
+
+                    a {
+                        color: #007bff;
+                        text-decoration: underline;
+                    }
+                }
+            }
+        }
+            
+    }
+
+    .features{
+        flex: 2;
+        background-color: #FFF1CB;
+        height: 100vh;
+
+        @include sm{
+            flex: none;
+            padding-top: 20px;
+            border-radius: 5px;
+        }
+        
+
+        .wrapper{
+            padding-left: 20px;
+            padding-right: 50px;
+
+            @include sm{
+                padding-right: 10px;
+                padding-left: 10px;
+                margin-bottom: 20px;
+            }
+
+            .title{
+                font-weight: bold;
+                font-size: 20px;
+                margin-bottom: 10px;
+            }
+
+            .boxes{
+                background-color: white;
+                border-radius: 5px;
+                margin-bottom: 20px;
+
+                .things{
+                    display: flex;
+                    gap: 10px;
+                    align-items: center;
+                    padding: 10px;
+
+                    .image{
+                        img{
+                            height: 40px;
+                            width: 40px;
+                            border-radius: 5px;
+                        }
+                    }
+                    .detail{
+                        .para{
+                            font-size: 14px;
+                        }
+                    }
+                }
+            }
+
+            .sizes{
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+                margin-bottom: 20px;
+                gap: 5px;
+
+                
+
+                .home{
+                    background-color: white;
+                    display: flex;
+                    gap:10px;
+                    align-items: center;
+                    padding: 5px;
+                    border-radius: 5px;
+
+                
+
+                    .image{
+                        img{
+                            height: 30px;
+                            width: 30px;
+                            object-fit: cover;
+
+                            @include sm{
+                                height: 20px;
+                                width: 20px;
+                                object-fit: cover;
+                            }
+                        }
+                    }
+                    .details{
+                        display: flex;
+                        font-size: 15px;
+
+                        p{
+                            @include sm{
+                                font-size: 10px;
+                            }
+                        }
+                    }
+                }
+            }
+
+            .places{
+                display: flex;
+                background-color: white;
+                justify-content: space-between;
+                align-items: center;
+                border-radius: 5px;
+                margin-bottom: 20px;
+
+                .home{
+                    display: flex;
+                    gap:10px;
+                    align-items: center;
+                    padding: 5px;
+
+                    .details{
+                        p{
+                            @include sm{
+                                font-size: 12px;
+                            }
+                        }
+                    }
+
+                    .distance{
+                        font-size: 14px;
+                        color: grey;
+
+                        @include sm{
+                            font-size: 8px;
+                            color: grey;
+                        }
+                    }
+                }
+
+            }
+
+            .mapContainer{
+                height: 200px;
+                width: 100%;
+                padding-bottom: 30px;
+
+                .leaflet-container {
+                    height: 100% !important;
+                    width: 100% !important;
+                    border-radius: 8px;
+                    z-index: 0;
+                }
+            }
+
+            .buttons{
+                display: flex;
+                justify-content: space-between;
+                align-items: center;
+
+                button{
+                    display: flex;
+                    align-items: center;
+                    gap:5px;
+                    padding: 10px;
+                    border-radius: 5px;
+                    background-color: white;
+                    cursor: pointer;
+                    border: 2px solid #E9D484;
+                }
+            }
+        }
+
+    }
+}

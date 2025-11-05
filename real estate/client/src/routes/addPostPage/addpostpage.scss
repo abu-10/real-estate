@@ -1,0 +1,117 @@
+.addpostpage{
+    display: flex;
+    height: 100%;
+    font-family: sans-serif;
+
+    .postContainer{
+        flex: 3;
+        padding-bottom: 40px;
+
+        .wrapper {
+            padding-right: 50px;
+            display: flex;
+            flex-direction: column;
+            gap: 40px;
+            padding-bottom: 40px;
+
+            .enterDetails {
+                display: flex;
+                flex-wrap: wrap;
+                gap: 50px;
+                justify-content: flex-start;
+                align-items: flex-start;
+
+                .item {
+                    display: flex;
+                    flex-direction: column;
+                    gap: 5px;
+                    width: 150px;         /* Ensures consistent width */
+                }
+
+                input,
+                select {
+                    width: 100%;          /* Fills the .item box (150px) */
+                    padding: 10px;
+                    border: 1px solid grey;
+                    border-radius: 5px;
+                    box-sizing: border-box;
+                    font-size: 14px;
+                    background-color: #fff;
+                    transition: border-color 0.2s ease;
+                    color: grey;
+
+                    &:focus {
+                        border-color: #B6771D;
+                        outline: none;
+                    }
+                }
+
+                label {
+                    font-size: 12px;
+                    font-weight: 500;
+                    color: grey;
+                }
+            }
+
+            .descContainer {
+                display: flex;
+                flex-direction: column;
+                gap: 10px;
+                width: 100%;
+                max-width: 700px;
+                margin-top: 30px;
+
+                label {
+                    font-size: 14px;
+                    font-weight: 500;
+                    color: grey;
+                }
+
+                .descBox {
+                    height: 200px;
+                    .ql-container {
+                    min-height: 150px;
+                    }
+                }
+            }
+            .submit{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-top: 50px;
+            padding-bottom: 20px;
+        
+
+            button{
+                padding: 10px;
+                background-color: #B6771D;
+                color: white;
+                border: none;
+                border-radius: 5px;
+                cursor: pointer;
+            }
+        }
+        }
+
+        
+    }
+    
+    .imageContainer{
+        flex: 2;
+        background-color: #FFF1CB;
+
+        .wrapper{
+            padding-left: 20px;
+
+        button{
+            margin-top: 20px;
+            padding: 10px;
+            cursor: pointer;
+            background-color: #70B2B2;
+            border: none;
+            color: white;
+            border-radius: 5px;
+        }
+    }
+    }
+}

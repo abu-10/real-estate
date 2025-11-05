@@ -1,0 +1,16 @@
+.popupContainer{
+    display: flex;
+    gap: 10px;
+
+    img{
+        height: 48px;
+        width: 58px;
+        border-radius: 5px;
+    }
+
+    .textContainer{
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+    }
+}

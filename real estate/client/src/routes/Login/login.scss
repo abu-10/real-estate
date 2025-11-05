@@ -1,0 +1,63 @@
+@import "../../responsive.scss";
+
+.login{
+    display: flex;
+    height: 100%;
+    font-family: sans-serif;
+    
+
+    .wrapper{
+        flex: 3;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        gap: 20px;
+        height: 100%;
+
+        input{
+        border: 1px solid grey;
+        border-radius: 5px;
+        padding: 10px;
+        width: 250px;
+        }
+
+        button{
+        background-color: #70B2B2;
+        border-radius: 5px;
+        padding: 15px;
+        width: 250px;
+        border: none;
+        cursor: pointer;
+        font-size: 16px;
+        color: white;
+        }
+
+        span{
+            text-decoration: underline;
+            color: grey;
+            cursor: pointer;
+        }
+    }
+
+    .imageContainer{
+        flex: 2;
+        background-color: #FFF1CB;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+
+        @include sm{
+            display: none;
+        }
+
+        img{
+            height: 90%;
+            width: 100%;
+            object-fit: cover;
+
+            
+
+        }
+    }
+}

@@ -1,0 +1,82 @@
+@import "../../responsive.scss";
+
+.profile{
+    display: flex;
+    height: 100vh;
+    font-family: sans-serif;
+
+    @include sm{
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .details{
+        flex: 3;
+
+        .wrapper{
+            padding-right: 50px;
+
+            .title{
+                display: flex;
+                justify-content: space-between;
+                padding-bottom: 20px;
+
+                button{
+                    background-color: #E9D484;
+                    padding: 10px 20px;
+                    cursor: pointer;
+                    border: none;
+                }
+            }
+
+            .userInfo{
+                display: flex;
+                flex-direction: column;
+                gap:15px;
+                padding-bottom: 20px;
+
+                span{
+                    display: flex;
+                    align-items: center;
+                    gap:10px;
+                }
+
+                img{
+                    height: 30px;
+                    width: 30px;
+                    border-radius: 50%;
+                }
+
+                button{
+                    display: flex;
+                    justify-content: flex-start;
+                    max-width: fit-content;
+                    padding: 10px 20px;
+                    background-color: #E9D484;
+                    cursor: pointer;
+                    border: none;
+                }
+            }
+        }
+    }
+
+    .chatspace{
+        flex: 2;
+        background-color: #FFF1CB;
+        height: 100%;
+        @include sm{
+            margin-bottom: 20px;
+        }
+
+        .wrapper{
+            padding: 0 20px;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+
+            @include sm{
+            margin-bottom: 20px;
+        }
+        }
+    }
+}

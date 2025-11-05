@@ -1,0 +1,145 @@
+@import "../../responsive.scss";
+
+.chat{
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    font-family: sans-serif;
+    height: 100%;
+    
+
+    .messages{
+        flex: 1;
+        display: flex;
+        flex-direction: column;
+        gap: 10px;
+        overflow: scroll;
+    &::-webkit-scrollbar{
+        display: none;
+    }
+
+    .message{
+        display: flex;
+        gap: 15px;
+        align-items: center;
+        background-color: white;
+        border-radius: 5px;
+        padding: 10px;
+
+        img{
+            height: 30px;
+            width: 30px;
+            border-radius: 50%;
+        }
+    }
+
+    }
+
+    .chatbox{
+        flex: 1;
+        border: 1px solid #E9D484;
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+         
+        .top{
+            display: flex;
+            justify-content: space-between;
+            background-color: #E9D484;
+            padding: 10px;
+            align-items: center;
+            margin-bottom: 10px;
+            
+            .user{
+                display: flex;
+                align-items: center;
+                gap: 10px;
+                cursor: pointer;
+
+                img{
+                    height: 30px;
+                    width: 30px;
+                    border-radius: 50%;
+                    object-fit: cover;
+                }
+                
+            }
+            .close{
+                    cursor: pointer;
+                }
+        }
+
+        .middle{
+            display: flex;
+            flex-direction: column;
+            background-color: #FFF1CB;
+            gap:5px;
+
+            .ping {
+                display: inline-flex;
+                flex-direction: column;
+                padding: 8px 12px;
+                max-width: 70%;
+                word-wrap: break-word;
+
+                &.sent {
+                    align-self: flex-end;
+                    .para {
+                        background-color: #dcf8c6;
+                        border-radius: 10px 10px 0 10px;
+                    }
+                    .time {
+                        text-align: right;
+                        color: #555;
+                    }
+                }
+
+                &.received {
+                    align-self: flex-start;
+                    .para {
+                        background-color: #fff;
+                        border-radius: 10px 10px 10px 0;
+                    }
+                    .time {
+                        text-align: left;
+                        color: #777;
+                    }
+                }
+
+                .para {
+                    padding: 8px 12px;
+                    font-size: 15px;
+                    line-height: 1.4;
+                    box-shadow: 0 1px 2px rgba(0,0,0,0.1);
+                }
+
+                .time {
+                    font-size: 11px;
+                    margin-top: 3px;
+                }
+            }
+        }
+
+        .bottom{
+            display: flex;
+            margin-top: 10px;
+            gap: 5px;
+            
+            
+            textarea{
+
+                width: 90%;
+                padding: 5px;
+                border: 2px solid #E9D484;
+            }
+            button{
+                background-color: #E9D484;
+                padding: 10px 15px;
+                border: none;
+                cursor: pointer;
+                border-radius: 5px;
+            }
+        }
+    }
+
+}

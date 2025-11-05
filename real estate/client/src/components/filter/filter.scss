@@ -1,0 +1,76 @@
+.filter{
+    padding-top: 20px;
+    padding-right: 50px;
+    font-family: sans-serif;
+    display: flex;
+    gap: 10px;
+    flex-direction: column;
+
+    p{
+        font-size: 25px;
+        font-weight: 300;
+    }
+    .top{
+        padding-top: 10px;
+        .item{
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+
+            input{
+                width: 100%;
+                font-size: 15px;
+                padding: 10px;
+                color: grey;
+                border-radius: 5px;
+                border: 1px solid grey;
+            }
+        }
+
+    }
+
+    .bottom{
+        display: flex;
+        justify-content: space-around;
+        gap: 15px;
+
+        .item{
+            flex: 1;
+            label{
+                font-size: 14px;
+            }
+            select{
+                padding: 5px;
+                width: 100%;
+                color: grey;
+                border: 1px solid grey;
+                border-radius: 5px;
+            option{
+                padding: 10px;
+                color: white;
+                background-color: gray;
+            }
+            }
+
+            input{
+                padding: 5px;
+                width: 100%;
+                border: 1px solid grey;
+                border-radius: 5px;
+            }
+        }
+
+        button{
+            padding: 10px 15px;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            background-color: #E9D484;
+            border: none;
+            color: white;
+            cursor: pointer;
+        }
+
+
+    }
+}
